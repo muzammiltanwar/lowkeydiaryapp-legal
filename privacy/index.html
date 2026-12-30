@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Lowkey</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #000000;
+      --surface: #0a0a0a;
+      --border: #222222;
+      --text: #e5e5e5;
+      --muted: #a3a3a3;
+      --heading: #ffffff;
+      --accent: #ffffff;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+    .nav {
+      margin-bottom: 36px;
+      font-size: 0.9rem;
+    }
+    .nav a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .nav a:hover {
+      color: var(--heading);
+    }
+    h1 {
+      color: var(--heading);
+      font-size: 2rem;
+      line-height: 1.25;
+      margin: 0 0 20px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      color: var(--heading);
+      font-size: 1.25rem;
+      margin: 36px 0 12px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin: 0 0 14px;
+      color: var(--text);
+    }
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+    .meta {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .meta div {
+      margin-bottom: 4px;
+    }
+    .meta div:last-child {
+      margin-bottom: 0;
+    }
+    .meta strong {
+      color: var(--heading);
+    }
+    strong {
+      color: var(--heading);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: #141414;
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #f5f5f5;
+      word-break: break-word;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-word;
+    }
+    a:hover {
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="nav">
+      <a href="/">&larr; Back to Lowkey</a>
+    </nav>
+
+    <h1>Privacy Policy for Lowkey</h1>
+
+    <div class="meta">
+      <div><strong>Effective Date:</strong> December 30, 2026</div>
+      <div><strong>Developer:</strong> Muzammil Bilal Tanwar</div>
+      <div><strong>App Package:</strong> <code>com.aistudio.lowkey.vxkqzm</code></div>
+      <div><strong>Contact Email:</strong> <a href="mailto:lowkeydiaryapp@gmail.com">lowkeydiaryapp@gmail.com</a></div>
+    </div>
+
+    <h2>1. Overview &amp; Zero-Server Architecture</h2>
+    <p>Lowkey (“we,” “our,” or “the App”) is a personal journaling and self-reflection application designed around local-first privacy. <strong>Lowkey operates no developer-owned backend servers, does not run third-party advertising SDKs, and does not collect analytics, crash telemetry, or behavioral tracking data.</strong></p>
+    <p>Because we do not operate servers, we never see, collect, sell, rent, or have access to your journal entries, attachments, PINs, or optional backup passphrases.</p>
+
+    <h2>2. Information You Create and Store in the App</h2>
+    <p>All content you enter stays on your device unless you choose to connect your own Google Drive for backup or manually export/share files. This may include:</p>
+    <ul>
+      <li><strong>Journal Content:</strong> Entry titles, body text, highlights, tags, mood and feeling labels, corner tags, veiled entry settings, and Good Things Jar notes.</li>
+      <li><strong>Personal Tools Data:</strong> Future letters, problem/solution logs, goal countdowns, and—only if you opt in—menstrual cycle and period flow/symptom logs (“Period Tracker”).</li>
+      <li><strong>Profile &amp; Preferences:</strong> Display name, personal note, theme/font selections, reminder schedules, and app customization settings.</li>
+      <li><strong>Optional Media Attachments:</strong> Photos you select and voice notes (<code>.m4a</code>) you record inside entries.</li>
+      <li><strong>Optional Google Account Information:</strong> If you sign in with Google to enable Drive sync, Lowkey uses Android Credential Manager and Google OAuth 2.0 solely to obtain your Google account email address, display name (shown locally in Settings), and permission to sync with your hidden Drive app folder.</li>
+    </ul>
+
+    <h2>3. How Your Data Is Protected</h2>
+    <ul>
+      <li><strong>On-Device Encryption at Rest:</strong> Diary entries, titles, tags, highlights, drafts, future letters, Good Things Jar notes, problem records, goals, period logs, and profile notes stored on your phone are encrypted using <strong>AES-256-GCM</strong> with hardware-backed keys managed by the <strong>Android Keystore</strong> (on supported devices).</li>
+      <li><strong>Local App Lock &amp; Biometrics:</strong> Optional 4-digit primary and decoy PINs are salted and hashed strictly on your device using <strong>PBKDF2-HMAC-SHA256 (120,000 iterations)</strong>. If you enable biometric unlock, authentication is handled by Android’s system BiometricPrompt; Lowkey never reads or stores biometric data.</li>
+      <li><strong>Screenshot Shield &amp; OS Backup Opt-Out:</strong> Lowkey enables Android’s <code>FLAG_SECURE</code> shield by default (configurable in Settings) to block screenshots and hide app previews in Recent Apps, and disables Android OS automatic cloud/ADB backup (<code>allowBackup="false"</code>).</li>
+      <li><strong>On-Device Integrity Checks:</strong> Before viewing backup codes or exporting unencrypted files, Lowkey runs local, permission-free checks for root or emulator indicators to warn you of potential device-level security risks.</li>
+    </ul>
+
+    <h2>4. Optional Google Drive Backup &amp; Sync</h2>
+    <p>Connecting Google Drive is completely optional; Lowkey works offline without an account. If you choose to connect Google Drive:</p>
+    <ul>
+      <li><strong>Restricted Scope (<code>drive.appdata</code>):</strong> Lowkey requests only the <a href="https://www.googleapis.com/auth/drive.appdata" target="_blank" rel="noopener noreferrer">https://www.googleapis.com/auth/drive.appdata</a> permission. This grants access exclusively to a hidden, Lowkey-specific folder (<code>appDataFolder</code>) inside <strong>your own</strong> Google Drive. Lowkey cannot view, modify, or access any other files or folders in your Google Drive.</li>
+      <li><strong>Direct Pin-Verified Connection:</strong> Your device communicates directly with Google Drive APIs (<code>googleapis.com</code>) over <strong>HTTPS (TLS 1.2/1.3)</strong> using <strong>Google Trust Services SPKI certificate pinning</strong>.</li>
+      <li><strong>Client-Side Encryption of Structured Backup Data:</strong> Your structured backup file (<code>lowkey_diary_v1.json</code>—containing entries, tags, moods, tools data, period logs, and preferences) is encrypted <strong>on your phone before upload</strong> using <strong>AES-256-GCM</strong> and a key derived via <strong>PBKDF2-HMAC-SHA256 (100,000 iterations)</strong> from your private Drive backup passphrase. <strong>Neither the developer nor Google stores or can reset this passphrase.</strong> If you lose it and wipe or switch devices, encrypted Drive backups cannot be decrypted.</li>
+      <li><strong>Synced Media Attachments:</strong> Photos (<code>.jpg</code>) and voice notes (<code>.m4a</code>) attached to entries are stored in private on-device app storage and, when Drive sync is enabled, uploaded directly over pinned HTTPS as media files inside your private Google Drive <code>appDataFolder</code>.</li>
+      <li><strong>Google API Limited Use Compliance:</strong> Lowkey’s use and transfer of information received from Google APIs strictly adhere to the <strong>Google API Services User Data Policy</strong>, including the Limited Use requirements.</li>
+    </ul>
+
+    <h2>5. Android Permissions Explained</h2>
+    <p>Lowkey requests only the permissions required for features you choose to use:</p>
+    <ul>
+      <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly for optional Google Sign-In and direct Google Drive <code>appDataFolder</code> sync.</li>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>, optional runtime permission):</strong> Requested only when you tap to record an audio voice note in an entry. Lowkey never records audio in the background.</li>
+      <li><strong>Notifications &amp; Boot (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used only if you enable daily journal reminders, to deliver local reminders and reschedule them after your phone restarts.</li>
+      <li><strong>Photos (Zero-Permission Android Photo Picker):</strong> Entry photos are selected via Android’s system Photo Picker (<code>PickVisualMedia</code>), which grants one-time access only to the specific image you pick without requesting broad storage permissions.</li>
+    </ul>
+
+    <h2>6. Exports, Data Retention, and Deletion</h2>
+    <ul>
+      <li><strong>Trash Retention:</strong> Entries moved to Recently Deleted stay in local trash for 30 days (and are marked for sync deletion if Drive sync is enabled) before automatic permanent removal, unless you empty them sooner.</li>
+      <li><strong>Local Exports:</strong> You may export your diary locally as <code>.txt</code>, <code>.md</code>, PDF, or summary image cards via Android’s system share/storage sheet. Exported files are outside Lowkey’s encrypted vault and are your responsibility to safeguard.</li>
+      <li><strong>Deleting Your Data:</strong>
+        <ul>
+          <li>You can <strong>Clear local entries</strong> or <strong>Disconnect Google Drive</strong> anytime in Settings.</li>
+          <li>Using <strong>Delete account</strong> in Settings permanently erases all local database records, media files, PINs, and preferences on your phone and—if connected—deletes your encrypted backup and synced media from your Google Drive <code>appDataFolder</code>.</li>
+          <li>Uninstalling the app removes all local data from the device. You may also revoke Lowkey’s Google Drive permission anytime at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2>7. Health &amp; Wellness Data Notice</h2>
+    <p>If you choose to enable the optional <strong>Period Tracker</strong>, any cycle dates, flow intensity, symptoms, and linked notes you enter are treated with the same strict on-device AES-256-GCM encryption and optional client-side encrypted Drive backup as your diary entries. This information is <strong>never</strong> shared with developers, advertisers, or third parties.</p>
+
+    <h2>8. Children’s Privacy</h2>
+    <p>Lowkey is not intended for or directed at children under the age of 13 (or the minimum digital consent age in your jurisdiction, such as 16 in the EEA/UK where applicable). Because we do not operate servers or knowingly collect personal data from children, please contact us if you believe a child’s Google account was connected inappropriately.</p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>If Lowkey adds new features that change how data is processed, we will update this Privacy Policy and revise the Effective Date above.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>For privacy questions, support, or feedback:<br />
+    <strong>Email:</strong> <a href="mailto:lowkeydiaryapp@gmail.com">lowkeydiaryapp@gmail.com</a></p>
+
+    <footer>
+      &copy; 2026 Muzammil Bilal Tanwar &middot; Lowkey Diary
+    </footer>
+  </main>
+</body>
+</html>
